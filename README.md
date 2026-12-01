@@ -24,5 +24,5 @@ Este es mi trabajo final para el curso de QA Automation. Armé un framework de p
 # Cómo instalarlo
 1. Clonar el repositorio:
 ```bash
-git clone [https://github.com/](https://github.com/)<danialbarenga>/proyecto-final-automation-testing-daniela-albarenga.git
+git clone [https://github.com/](https://github.com/)danialbarenga/proyecto-final-automation-testing-daniela-albarenga.git
 cd proyecto-final-automation-testing-daniela-albarenga
